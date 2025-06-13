@@ -1,3 +1,3 @@
 Welcome to the gas-packing wiki!
 
-Also the [power] app!
+Also the [power](power) app!
