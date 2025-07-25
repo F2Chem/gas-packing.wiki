@@ -1,3 +1,3 @@
 Flow chart of the generalised gas filling process
 
-<img width="1596" height="7568" alt="Image" src="https://github.com/user-attachments/assets/7d765e1c-2001-48de-800a-df6a9e0ca84c" />
+<img width="1601" height="3986" alt="Image" src="https://github.com/user-attachments/assets/3e1aca8a-f734-4baf-80c1-4361efcb756a" />
