@@ -6,29 +6,26 @@ Each cylinder is isolated from the rest. During the filling process a manifold i
 
 The process is:
 
-***
+```
+Record batch tank weight
+Record white cylinder weight
 
-Connect up to five cylinders
+REPEAT for each set of cylinders:
+  Connect up to five (or less) cylinders
+  Weigh stillage
+  Evacuate five cylinders to white cylinder
+  Weigh stillage
 
-Weigh
-> Evacuate five cylinders*
->
-> Weigh
->
-> > Fill cylinder**
-> >
-> > Weigh
-> >
-> > Repeat five times
->
-> > Pump off 5 kg from cylinder (this reduces inerts)*
-> >
-> > Weigh
-> >
-> > Repeat five times
->
-> Repeat
+  REPEAT for each connected cylinder:
+    Change batch tank if necessary
+    Fill cylinder from batch tank
+    Weigh stillage
 
- (*) Gas pumped off is recovered to a "white cylinder" which is also weighed at start and finish. If the cylinder is full, a second must be used.
+  REPEAT for each connected cylinder:
+    Change white cylinder if necessary
+    Pump off 5 kg from cylinder to white cylinder (this reduces inerts)
+    Weigh stillage
 
- (**) Gas is pumped in from the batch tank, and again must be weighed and may require a second
+Record batch tank weight
+Record white cylinder weight
+
