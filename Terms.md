@@ -10,7 +10,7 @@ Gases are stored in cylindrical contains because they can withstand more pressur
 
 ### Octafluoropropane
 
-An inert gas, C3F8, used for cooling and electronics manufacture. It boils at -29°C.
+An inert gas, C3F8, used for cooling and electronics manufacture. It boils at -37°C.
 
 ### Perfluorobutane
 
