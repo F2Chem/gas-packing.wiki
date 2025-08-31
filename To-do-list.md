@@ -31,10 +31,6 @@ If an expired cylinder is used, the system must flag that (whether in database o
 
 # Filling
 
-*Filling needs to be linked to an Order line, not order
-
-Where it says filling 1 or whatever, add at the end of the line what size cylinder this is and how much we want in it.
-
 Some steps may also need their own target wt 
 
 For steps 5 and 6, also add to the above in brackets the weight we are aiming for, i.e. the tare plus connectors plus the target
