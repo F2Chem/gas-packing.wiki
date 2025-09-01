@@ -44,10 +44,6 @@ Also needs a final wt with connections removed... I think. Leave that for now
 
 # List batches
 
-If there is no end weight, show a dash, not zero
-
-If there is an end weight, also give the wt used (the difference)
-
 
 # Recycle
 
