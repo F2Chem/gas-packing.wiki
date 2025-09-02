@@ -3,7 +3,6 @@
 
 # List orders
 
-Add unit tests to check the number of fills and total wt should only count the completed fills
   
 
 # Add new order line
