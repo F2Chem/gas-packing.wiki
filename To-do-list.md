@@ -40,6 +40,9 @@ Add order number
 # List batches
 
 
+# For Becca
+When you filter on the orderlist page by something that has no results, the filter button goes leaving you stuck.
+
 # Recycle
 
 *still needs a table for this - copy the Batch class
