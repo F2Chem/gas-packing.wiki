@@ -24,8 +24,6 @@ Add a link to close the order. This is what will send the email. Needs a new sta
 
 # List cylinders 
 
-If an expired cylinder is used, the system must flag that (whether in database or just added) and stop the filling at that point - but tell the user!
-
 
 # Edit order
 
