@@ -6,7 +6,6 @@ Check that there is a customer and an order number
 
 # List orders
 
-Only allow edit if not closed
 Remove stillage from orderlines
 
 # Add new order line
@@ -17,7 +16,7 @@ Ensure everything is filled in (except heel)
 
 Add a link to the edit page for the whole order - but only if it has not been closed 
 
-Add a link to close the order. This is what will send the email. Needs a new status.
+Needs to send an email when closing an order
 
 # Filling detail  
 
