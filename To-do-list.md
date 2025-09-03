@@ -1,15 +1,23 @@
+Status colours need to be foreground as well as background to ensure they can all be read.
+
 # Orders
 
+Check that there is a customer and an order number
 
 # List orders
 
-  
+Only allow edit if not closed
+Remove stillage from orderlines
 
 # Add new order line
 
+Ensure everything is filled in (except heel)
 
 # Detail order
 
+Add a link to the edit page for the whole order - but only if it has not been closed 
+
+Add a link to close the order. This is what will send the email. Needs a new status.
 
 # Filling detail  
 
@@ -21,6 +29,7 @@ If an expired cylinder is used, the system must flag that (whether in database o
 
 # Edit order
 
+Add order number
 
 # Create cylinder
 
