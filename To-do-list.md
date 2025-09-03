@@ -30,16 +30,6 @@ If an expired cylinder is used, the system must flag that (whether in database o
 
 # Filling
 
-Some steps may also need their own target wt 
-
-For steps 5 and 6, also add to the above in brackets the weight we are aiming for, i.e. the tare plus connectors plus the target
-
-Does not count right. I set up two order lines, with 4 and 1 cylinders, and it took me to filling 6! Linking to order line may resolve?
-
-Has to detect if there is a heel (first wt greater than the tare). If there is, and we are not keeping the heel, need to tell user - and make it obvious - and record an extra wt after pump down
-
-Also needs a final wt with connections removed... I think. Leave that for now
-
 
 # List batches
 
