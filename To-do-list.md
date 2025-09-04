@@ -2,21 +2,15 @@ Status colours need to be foreground as well as background to ensure they can al
 
 # Orders
 
-Check that there is a customer and an order number
 
 # List orders
 
-Order the list by ID (i think). At the moment the order can change, which is confusing.
 
 # Add new order line
 
-Ensure everything is filled in (except heel)
 
 # Detail order
 
-I think packing instruction is not getting shown
-
-Needs to send an email when closing an order (has this been done?)
 
 # Filling detail  
 
@@ -26,7 +20,6 @@ Needs to send an email when closing an order (has this been done?)
 
 # Edit order
 
-Add order number
 
 # Create cylinder
 
@@ -36,11 +29,6 @@ Add order number
 
 # Filling
 
-Step 3 needs to be split into two parts because of the heel. Currently if there is a heel and the heel needs to be removed, it just loops back to step 3. We need another step - and calling it 3A is fine as it will often not be required. Need to save in the database both weights, with and without heel. Therefore your calcs need to allow for one to be missing OR have the view fill in both after step 3 if skipping 3a.
-
-Step 5 and 6, put in both the target net weight and target total weight.
-
-In fact, put in the all the details on every fill step (fill number, cylinder size, etc.). Maybe as its own html snippet and an include, so when I decided I want more, it can be easily added.
 
 # List batches
 
