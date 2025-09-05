@@ -8,8 +8,6 @@ I think we need to allow both packer and analyst to add their own comments. That
 
 # List orders
 
-Hide the edit button for orders once the status is closed or later
-
 Sort the list by ID, highest first (has someone tried to do this already? looks like it is sorted by status currently)
 
 Remove the column for number of order lines
@@ -21,9 +19,6 @@ Total fills column should be x/y where x is the number done and y is the number 
 
 # Detail order
 
-Remove edit button once closed
-
-In the table of fillings, add the cylinder tare
 
 # Filling detail  
 
