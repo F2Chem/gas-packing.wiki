@@ -8,10 +8,6 @@ I think we need to allow both packer and analyst to add their own comments. That
 
 # List orders
 
-Sort the list by ID, highest first (has someone tried to do this already? looks like it is sorted by status currently)
-
-Remove the column for number of order lines
-
 Total fills column should be x/y where x is the number done and y is the number required (summed across order lines). I suggest a method in the Order class that produces a string.
 
 # Add new order line
@@ -53,9 +49,6 @@ Also need an end weight - that is the weight after the connection is removed. Un
 
 # List batches
 
-
-# For Becca
-When you filter on the orderlist page by something that has no results, the filter button goes leaving you stuck.
 
 # Recycle
 
