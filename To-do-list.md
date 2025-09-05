@@ -27,13 +27,17 @@ Total fills column should be x/y where x is the number done and y is the number 
 
 Remove edit button once closed
 
+In the table of fillings, add the cylinder tare
+
 # Filling detail  
 
 The table also needs the start weight and the final weight (see below). Some of these are not applicable in some situations.
 
 Also want to calculate (a) how much was taken from the tank (the difference between connection wt and end wt) and (b) how much went to recycle (the difference between start and after heel, plus the difference between end weight and pulled weight). Put these in the list, not table.
 
-Remove the edit button.
+Remove the edit button. Clicking the button removes the cylinder by the way, so also remove the function in views.py
+
+Step 6: Enter Weight After Pulling Out - You need to include the weight of the connections at this pint for the two target weights
 
 # List cylinders 
 
