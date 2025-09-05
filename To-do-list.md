@@ -1,7 +1,3 @@
-App home page (http://localhost:8000/gas_filling/) to redirect to http://localhost:8000/gas_filling/order/
-
-
-
 # Orders
 
 The new order created email should be sent when the order is closed, not when the order is created.
