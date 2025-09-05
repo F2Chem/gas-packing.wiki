@@ -29,3 +29,6 @@ REPEAT for each set of cylinders:
 Record batch tank weight
 Record white cylinder weight
 
+```
+![Image](https://github.com/user-attachments/assets/fe265100-3834-40d1-a6a5-0c3927aa5b0a)
+
