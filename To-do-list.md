@@ -2,8 +2,6 @@
 
 The new order created email should be sent when the order is closed, not when the order is created.
 
-The email should have a link to the order details page
-
 I think we need to allow both packer and analyst to add their own comments. That means extra database fields. Put the text fields in when they sign off as packed and released, with no option to edit. Make the packer's optional, but analyst required.
 
 # List orders
