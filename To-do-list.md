@@ -18,13 +18,9 @@ The filter options would be better on the left with the buttons. And the create 
 
 ## Mark as packed
 
-This page needs additional widgets. I think a text box for the import certificate number, a check box to confirm export certificate applied for, and something else too. At the moment it has "Packers instructions", which is wrong. But a box for packers comments would be good. The order page has a line for that. Anything filled in in the text box seems to get lost.
-
-If the number filled is not right, put a warning on this page. I think still allow it because there might be situations you can mark it packed when some are outstanding.
 
 ## Mark as passed
 
-The comments here seem to disappear too. Not on show order page anywhere.
 
 ## Email
 
