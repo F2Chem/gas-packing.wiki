@@ -3,23 +3,31 @@
 
 ## List orders
 
+Create PDF causes an error "'NoneType' object has no attribute 'barcodeid'" for me.
+
+The filter options would be better on the left with the buttons. And the create PDF button next to the create order button.
+
 ## Detail order
 
 ## Edit order
 
+## Mark as...
+
+All these pages should use the order number to identify the order, not the ID (as a general rule, and certainly in all of this, the ID is internal detail for the database and the code, and not something that means anything to the user).
+
 ## Mark as packed
 
-This page needs additional widgets. I think a text box for the import certificate number, a check box to confirm export certificate applied for, and something else too.
-
+This page needs additional widgets. I think a text box for the import certificate number, a check box to confirm export certificate applied for, and something else too. At the moment it has "Packers instructions", which is wrong. But a box for packers comments would be good.
 
 # Order line
 
 # Add new order line
 
-
 # Filling
 
 ## Filling detail  
+
+CHECK ALL
 
 The table also needs the start weight and the final weight (see below). Some of these are not applicable in some situations.
 
@@ -66,7 +74,7 @@ Also need to aggregate all the batches with the same number. That might be easie
 
 # Recycle
 
-Need to record weight at start and end as we do with the batch, and to ask which recycle number rather than batch number, and get weights if different.
+CHECK Need to record weight at start and end as we do with the batch, and to ask which recycle number rather than batch number, and get weights if different.
 
 
 
