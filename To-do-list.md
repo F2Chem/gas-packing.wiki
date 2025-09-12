@@ -19,6 +19,16 @@ All these pages should use the order number to identify the order, not the ID (a
 
 This page needs additional widgets. I think a text box for the import certificate number, a check box to confirm export certificate applied for, and something else too. At the moment it has "Packers instructions", which is wrong. But a box for packers comments would be good.
 
+## Email
+
+Use order number, not ID
+
+Send the link as a clickable link. You will have to send it as HTML, and it probably needs to be tagged as such.
+
+URL is wrong.I was sent "http://127.0.0.1:8000/gas_filling/11/", should be "http://127.0.0.1:8000/gas_filling/order/11/".
+
+Where does it get "127.0.0.1" from? That will be wrong when it goes live, so think about how to handle that - unless it already does?
+
 # Order line
 
 # Add new order line
