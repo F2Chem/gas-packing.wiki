@@ -35,9 +35,11 @@ Where does it get "127.0.0.1" from? That will be wrong when it goes live, so thi
 
 # Filling
 
+Need to check if a previous filling exists; if not that do not try to set values on it - it generates an error!
+
 ## Filling detail  
 
-CHECK ALL
+Not sure if these have been done.
 
 The table also needs the start weight and the final weight (see below). Some of these are not applicable in some situations.
 
@@ -84,10 +86,7 @@ Also need to aggregate all the batches with the same number. That might be easie
 
 # Recycle
 
-CHECK Need to record weight at start and end as we do with the batch, and to ask which recycle number rather than batch number, and get weights if different.
-
-
-
+Need to record weight at start and end as we do with the batch, and to ask which recycle number rather than batch number, and get weights if different. This is at least part done.
 
 # Permissions
 
