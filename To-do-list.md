@@ -13,7 +13,6 @@ The filter options would be better on the left with the buttons. And the create 
 
 ## Mark as...
 
-All these pages should use the order number to identify the order, not the ID (as a general rule, and certainly in all of this, the ID is internal detail for the database and the code, and not something that means anything to the user).
 
 ## Mark as packed
 
@@ -27,13 +26,7 @@ The comments here seem to disappear too. Not on show order page anywhere.
 
 ## Email
 
-Use order number, not ID
-
 Send the link as a clickable link. You will have to send it as HTML, and it probably needs to be tagged as such.
-
-URL is wrong.I was sent "http://127.0.0.1:8000/gas_filling/11/", should be "http://127.0.0.1:8000/gas_filling/order/11/".
-
-Where does it get "127.0.0.1" from? That will be wrong when it goes live, so think about how to handle that - unless it already does?
 
 # Order line
 
