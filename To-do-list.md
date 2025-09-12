@@ -39,7 +39,9 @@ Need to check if a previous filling exists; if not that do not try to set values
 
 ## Filling detail  
 
-Not sure if these have been done.
+The abandon form fails because of the security check. Needs a hidden widget with the CSRF on it. Should be just a copy from another form. My bad!
+
+Not sure if these have been done:
 
 The table also needs the start weight and the final weight (see below). Some of these are not applicable in some situations.
 
