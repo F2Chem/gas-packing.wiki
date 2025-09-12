@@ -17,7 +17,13 @@ All these pages should use the order number to identify the order, not the ID (a
 
 ## Mark as packed
 
-This page needs additional widgets. I think a text box for the import certificate number, a check box to confirm export certificate applied for, and something else too. At the moment it has "Packers instructions", which is wrong. But a box for packers comments would be good.
+This page needs additional widgets. I think a text box for the import certificate number, a check box to confirm export certificate applied for, and something else too. At the moment it has "Packers instructions", which is wrong. But a box for packers comments would be good. The order page has a line for that. Anything filled in in the text box seems to get lost.
+
+If the number filled is not right, put a warning on this page. I think still allow it because there might be situations you can mark it packed when some are outstanding.
+
+## Mark as passed
+
+The comments here seem to disappear too. Not on show order page anywhere.
 
 ## Email
 
@@ -35,22 +41,23 @@ Where does it get "127.0.0.1" from? That will be wrong when it goes live, so thi
 
 # Filling
 
-Need to check if a previous filling exists; if not that do not try to set values on it - it generates an error!
+Need to check if a previous recycle exists; if not that do not try to set values on it - it generates an error!
 
-## Filling detail  
+I got an error when I changed the batch number saying the number already existed. That might just be because of testing stuff in weird ways, but check what happens when you do a new batch.
 
 The abandon form fails because of the security check. Needs a hidden widget with the CSRF on it. Should be just a copy from another form. My bad!
-
-Not sure if these have been done:
-
-The table also needs the start weight and the final weight (see below). Some of these are not applicable in some situations.
-
-Remove the edit button. Clicking the button removes the cylinder by the way, so also remove the function in views.py
 
 Step 6: Enter Weight After Pulling Out - You need to include the weight of the connections at this pint for the two target weights
 
 Also need an end weight - that is the weight after the connection is removed. Unless stillage?
 
+The heel removal and connections are the wrong way round. You need to connect the cylinder before the heel can be removed. The order needs to be weigh empty, then weigh with connectors. Compare weight empty with tare to determine heel. If there is a heel, and we are not keeping the heel, pump out the heel at this point. The expected weight here is the tare + weight_with_connected -  weight_empty.
+
+The target weight in steps 5 and 6 do not agree. Not sure which is wrong (target net weight is okay). Should be tare + weight_with_connected -  weight_empty + target_net_weight I think.
+
+## Filling detail  
+
+The heel weight is wrong; that is the empty weight after the heel is removed. Call the first weight the start weight. If a heel is removed, show that as the empty weight.
 
 # Cylinders 
 
@@ -89,6 +96,14 @@ Also need to aggregate all the batches with the same number. That might be easie
 # Recycle
 
 Need to record weight at start and end as we do with the batch, and to ask which recycle number rather than batch number, and get weights if different. This is at least part done.
+
+## list recycle
+
+Are start and end the wrong way round? Something feels wrong.
+
+# Rework
+
+May need to think about how to handle this.
 
 # Permissions
 
