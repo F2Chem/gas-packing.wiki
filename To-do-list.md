@@ -48,7 +48,7 @@ The abandon form fails because of the security check. Needs a hidden widget with
 
 This may already be the case - at least to some degree - but...
 
-What we call a batch is really a batch-order. That is, a batch should be created for each order, possibly more than one. That means that several batches could have the same batch number.
+What we call a batch is really a batch-order. That is, a batch should be created for each order, possibly more than one. That means that several batches could have the same batch number.       - fairly sure this is done, but haven't checked
 
 ## New batch
 
