@@ -3,9 +3,7 @@
 
 ## List orders
 
-Create PDF causes an error "'NoneType' object has no attribute 'barcodeid'" for me.
-
-The filter options would be better on the left with the buttons. And the create PDF button next to the create order button.
+Create PDF causes an error "'NoneType' object has no attribute 'barcodeid'" for me. - i think this is because you have old versions of objects
 
 ## Detail order
 
