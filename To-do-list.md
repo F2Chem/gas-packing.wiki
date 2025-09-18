@@ -5,8 +5,7 @@ Unit test coverage of views.py is still only 51%. For urls.py and models.py it i
 
 ## List orders
 
-Create PDF causes an error "'NoneType' object has no attribute 'barcodeid'" for me. 
---- i think this is because you have old versions of objects
+Create PDF needs to produce the PDF inside the browser so the user can see it!
 
 ## Detail order
 
@@ -33,8 +32,6 @@ Send the link as a clickable link. You will have to send it as HTML, and it prob
 
 # Filling
 
-The abandon form fails because of the security check. Needs a hidden widget with the CSRF on it. Should be just a copy from another form. My bad!
-
 ## Filling detail  
 
 # Cylinders 
@@ -45,7 +42,9 @@ The abandon form fails because of the security check. Needs a hidden widget with
 
 ## Edit cylinder
 
-## Show
+## Show cylinder
+
+Add the test expiry date, i.e., the test date plus five years (use the new constant - even better, a new method in Cylinder that uses the new constant) 
 
 # Batch
 
