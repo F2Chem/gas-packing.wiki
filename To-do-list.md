@@ -19,11 +19,6 @@ I think we need to accept this will not be right a first and see what the custom
 
 ## Mark as packed
 
-The widgets for Import Certificate Number and Export Certificate Applied For? need to go to Mark as Finished. I think I told you wrong on this one! Also they are compulsory.
-
-The analyst's comments need to be on the mark as passed/failed page, not mark as finished.
-
-Also need a further stage, "Dispatched" for when the order has been sent. Likely to be more data to add at this point about the transport company.
 
 ## Mark as passed
 
@@ -44,13 +39,9 @@ How will it cope with multiple pages?
 
 # Filling
 
-Need the abandon snippet on each step.
 
 ## Filling detail 
 
-I think the "Recycled Weight" is wrong. This is the difference between the start wt and empty wt if applicable plus the difference between the end wt and the pulled wt.
-
-The "empty weight" only needs to be displayed if it has a value.
 
 # Cylinders 
 
@@ -61,8 +52,6 @@ The "empty weight" only needs to be displayed if it has a value.
 ## Edit cylinder
 
 ## Show cylinder
-
-Add the test expiry date, i.e., the test date plus five years (use the new constant - even better, a new method in Cylinder that uses the new constant) 
 
 # Batch
 
@@ -80,8 +69,6 @@ What we call a batch is really a batch-order. That is, a batch should be created
 Also need to aggregate all the batches with the same number. That might be easiest in a second table, but you could also have an extra row after a set of entries with the same batch number and put the total there, or have an extra column, and have a running total for the batch. 
 
 # Recycle
-
-Need to record weight at start and end as we do with the batch, and to ask which recycle number rather than batch number, and get weights if different. This is at least part done.
 
 ## list recycle
 
