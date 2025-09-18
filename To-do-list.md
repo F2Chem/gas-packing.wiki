@@ -15,9 +15,15 @@ Create PDF needs to produce the PDF inside the browser so the user can see it!
 
 ## Mark as...
 
+I think we need to accept this will not be right a first and see what the customer wants once the system is up and running. Having just talked to her, she does not seem to know!
 
 ## Mark as packed
 
+The widgets for Import Certificate Number and Export Certificate Applied For? need to go to Mark as Finished. I think I told you wrong on this one! Also they are compulsory.
+
+The analyst's comments need to be on the mark as passed/failed page, not mark as finished.
+
+Also need a further stage, "Dispatched" for when the order has been sent. Likely to be more data to add at this point about the transport company.
 
 ## Mark as passed
 
@@ -26,13 +32,25 @@ Create PDF needs to produce the PDF inside the browser so the user can see it!
 
 Send the link as a clickable link. You will have to send it as HTML, and it probably needs to be tagged as such.
 
+## PDF
+
+Column names overlap.
+
+How will it cope with multiple pages?
+
 # Order line
 
 # Add new order line
 
 # Filling
 
-## Filling detail  
+Need the abandon snippet on each step.
+
+## Filling detail 
+
+I think the "Recycled Weight" is wrong. This is the difference between the start wt and empty wt if applicable plus the difference between the end wt and the pulled wt.
+
+The "empty weight" only needs to be displayed if it has a value.
 
 # Cylinders 
 
