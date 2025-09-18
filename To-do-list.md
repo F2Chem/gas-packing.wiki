@@ -1,3 +1,5 @@
+Unit test coverage of views.py is still only 51%. For urls.py and models.py it is 100%, so that is great!
+
 # Orders
 
 
