@@ -5,7 +5,6 @@ Unit test coverage of views.py is still only 51%. For urls.py and models.py it i
 
 ## List orders
 
-Create PDF needs to produce the PDF inside the browser so the user can see it!
 
 ## Detail order
 
@@ -28,10 +27,6 @@ I think we need to accept this will not be right a first and see what the custom
 Send the link as a clickable link. You will have to send it as HTML, and it probably needs to be tagged as such.
 
 ## PDF
-
-Column names overlap.
-
-How will it cope with multiple pages?
 
 # Order line
 
