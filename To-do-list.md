@@ -24,8 +24,6 @@ I think we need to accept this will not be right a first and see what the custom
 
 ## Email
 
-Send the link as a clickable link. You will have to send it as HTML, and it probably needs to be tagged as such.
-
 ## PDF
 
 # Order line
