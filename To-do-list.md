@@ -48,13 +48,6 @@ I think we need to accept this will not be right a first and see what the custom
 
 # Batch
 
-There must be different batches for octafluoropropane and perfluorobutane. I am now wondering where the perfluorobutane comes from; I do not think it is the batch tank. We may need to do this in two streams of batches. Leave for now!
-
-This may already be the case - at least to some degree - but...
-
-What we call a batch is really a batch-order. That is, a batch should be created for each order, possibly more than one. That means that several batches could have the same batch number.       
---- fairly sure this is done, but haven't checked. Not done. We maybe need to chat about how to do it.
-
 ## New batch
 
 ## List batches
