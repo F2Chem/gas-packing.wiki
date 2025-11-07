@@ -1,11 +1,14 @@
+### Weighing
+
+Presents an event; a weight measured on the balance. Has a weight and a timestamp.
+
+This is linked to a table in a different database, running SQL Server, rather than PostgreSQL (which makes testing and off-site development tricky!).
+
+
+
 ### Cylinder
 
 Represents a physical cylinder, so has a size, test date, barcode, etc.
-
-
-### TubeTrailerChassis
-
-Represents a physical chassis, so has a size (number of cylinders), test date, barcode.
 
 
 ### Order
@@ -28,7 +31,7 @@ An order has a status that indicates where we are in the process.
 An order can have many OrderLine objects. Each one has a cylinder size, cylinder_type, whether to keep a heel or not, how much to charge to each cylinder and how many. Order and OrderLine objects are created by the sales department.
 
 
-### FillingSet (formerly CylinderSet)
+### CylinderSet
 
 If the cylinder type is standard or isotank, there is one filling in a filling set.
 
@@ -36,7 +39,7 @@ If it is TubeTrailer the number of cylinders in the filling set is the number on
 
 If it is stillage and the number of outstanding fillings is less than five, then it is that number. If five or greater, then there are 5 fillings in the set (as there are only five connections on the pipework). 5 should be constant.
 
-A OrderLine may have many FillingSets.
+An OrderLine may have many CylinderSets.
 
 
 ### Filling
@@ -46,20 +49,25 @@ A Filling object represents filling a cylinder for an order. It belongs to a Cyl
 A FillingSet can have many Filling objects.
 
 
+### Stillage
+
+A group of cylinders - like to be two or three CylinderSets. Has its own weights. Does it have a bar code?
+
+
 ### Batch
 
 Product is produced in batches, but a Batch object represents the part of a batch used to fulfil an order. If the same physical batch is used for three orders, three Batch objects are created - but all with the same batch number. A Batch object can have many Filling objects.
+
 
 ### Recycle
 
 Material is removed at various points and pumped to a white cylinder for recycle. This is kind of the reverse of a batch.
 
-A Recycle object represents the part of a white cylinder used to fulfil an order. If the same white cylinder is used for three orders, three Recycle objects are created. A Recycle object can have many Filling objects.
-
-How are white cylinders identified?
+A Recycle object represents the part of a white cylinder used to fulfil an order. If the same white cylinder is used for three orders, three Recycle objects are created. A Recycle object can have many Filling objects. Behaves like a Batch object in reverse!
 
 
-### TubeTrailerChassis
+
+### TubeTrailerChassis (to be implemented)
 
 A cylinder might belong to a TubeTrailerChassis. It has a number of cylinders and a test date.
 
