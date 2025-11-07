@@ -14,7 +14,8 @@ A customer places an order.
 
 An order has a status that indicates where we are in the process.
   - Open: Sales department are in the process of creating
-  - In progress: Sales dept have finalised, and it is in the hands of the packager
+  - Closed: sales department have finished creation
+  - In progress: It is in the hands of the packager
   - Packed: Package has said it is done, now in hands of QC
   - Passed: QC have passed it
   - Failed: QC have failed it, and more work required by packager
